@@ -427,6 +427,10 @@
 "f": "ships/diana.jpg",
 "wpu": "Diana (1840 ship)"
 },
+"discoverer": {
+"f": "ships/discoverer.jpg",
+"wpu": "Discoverer (ship)"
+},
 "discoveryprincess": {
 "f": "ships/discoveryprincess.jpg",
 "wpu": "Discovery Princess"
